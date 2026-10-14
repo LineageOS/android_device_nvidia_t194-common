@@ -39,12 +39,6 @@ PRODUCT_COPY_FILES += \
     $(T194_DOWNSTREAM_PATH)/gv11b/pmu_bl.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gv11b/pmu_bl.bin \
     $(T194_DOWNSTREAM_PATH)/gv11b/pmu_sig.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gv11b/pmu_sig.bin
 
-# General firmware
-PRODUCT_COPY_FILES += \
-    $(T194_DOWNSTREAM_PATH)/tegra19x/nvhost_nvdec040_ns.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/nvidia/tegra194/nvdec.bin \
-    $(T194_DOWNSTREAM_PATH)/tegra19x/nvhost_nvenc070.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/nvidia/tegra194/nvenc.bin \
-    $(T194_DOWNSTREAM_PATH)/tegra19x/nvhost_nvjpg012.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/nvidia/tegra194/nvjpg.bin
-
 
 # Recovery / Boot Ramdisk
 PRODUCT_COPY_FILES += \

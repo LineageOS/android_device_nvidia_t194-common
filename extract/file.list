@@ -15,9 +15,6 @@ l4t-t186	drivers/lib/firmware/gv11b/NETC_img.bin			firmware/gv11b/
 l4t-t186	drivers/lib/firmware/gv11b/NETD_img.bin			firmware/gv11b/
 l4t-t186	drivers/lib/firmware/gv11b/pmu_bl.bin			firmware/gv11b/
 l4t-t186	drivers/lib/firmware/gv11b/pmu_sig.bin			firmware/gv11b/
-l4t-t186	drivers/lib/firmware/tegra19x/nvhost_nvdec040_ns.fw	firmware/tegra19x/
-l4t-t186	drivers/lib/firmware/tegra19x/nvhost_nvenc070.fw	firmware/tegra19x/
-l4t-t186	drivers/lib/firmware/tegra19x/nvhost_nvjpg012.fw	firmware/tegra19x/
 
 # Bootloader
 l4t-t186	bootloader/adsp-fw.bin				bootloader/
@@ -53,9 +50,6 @@ l4t-t194	drivers/lib/firmware/gv11b/NETC_img.bin			firmware/gv11b/
 l4t-t194	drivers/lib/firmware/gv11b/NETD_img.bin			firmware/gv11b/
 l4t-t194	drivers/lib/firmware/gv11b/pmu_bl.bin			firmware/gv11b/
 l4t-t194	drivers/lib/firmware/gv11b/pmu_sig.bin			firmware/gv11b/
-l4t-t194	drivers/lib/firmware/tegra19x/nvhost_nvdec040_ns.fw	firmware/tegra19x/
-l4t-t194	drivers/lib/firmware/tegra19x/nvhost_nvenc070.fw	firmware/tegra19x/
-l4t-t194	drivers/lib/firmware/tegra19x/nvhost_nvjpg012.fw	firmware/tegra19x/
 
 # Bootloader
 l4t-t194	bootloader/adsp-fw.bin				bootloader/
@@ -78,11 +72,6 @@ l4t-t194	bootloader/uefi_jetson.bin			bootloader/
 l4t-t194	bootloader/warmboot_t194_prod.bin		bootloader/
 
 # R36
-# Firmware
-l4t-t234	drivers/lib/firmware/tegra19x/nvhost_nvdec040_ns.fw	firmware/tegra19x/
-l4t-t234	drivers/lib/firmware/tegra19x/nvhost_nvenc070.fw	firmware/tegra19x/
-l4t-t234	drivers/lib/firmware/tegra19x/nvhost_nvjpg012.fw	firmware/tegra19x/
-
 # Bootloader
 l4t-t234	bootloader/adsp-fw.bin				bootloader/
 l4t-t234	bootloader/BOOTAA64.efi				bootloader/
