@@ -1,21 +1,4 @@
 # R32
-# Firmware
-l4t-t186	drivers/lib/firmware/gv11b/acr_ucode_dbg.bin		firmware/gv11b/
-l4t-t186	drivers/lib/firmware/gv11b/acr_ucode_prod.bin		firmware/gv11b/
-l4t-t186	drivers/lib/firmware/gv11b/fecs.bin			firmware/gv11b/
-l4t-t186	drivers/lib/firmware/gv11b/fecs_sig.bin			firmware/gv11b/
-l4t-t186	drivers/lib/firmware/gv11b/gpccs.bin			firmware/gv11b/
-l4t-t186	drivers/lib/firmware/gv11b/gpccs_sig.bin		firmware/gv11b/
-l4t-t186	drivers/lib/firmware/gv11b/gpmu_ucode.bin		firmware/gv11b/
-l4t-t186	drivers/lib/firmware/gv11b/gpmu_ucode_desc.bin		firmware/gv11b/
-l4t-t186	drivers/lib/firmware/gv11b/gpmu_ucode_image.bin		firmware/gv11b/
-l4t-t186	drivers/lib/firmware/gv11b/NETA_img.bin			firmware/gv11b/
-l4t-t186	drivers/lib/firmware/gv11b/NETB_img.bin			firmware/gv11b/
-l4t-t186	drivers/lib/firmware/gv11b/NETC_img.bin			firmware/gv11b/
-l4t-t186	drivers/lib/firmware/gv11b/NETD_img.bin			firmware/gv11b/
-l4t-t186	drivers/lib/firmware/gv11b/pmu_bl.bin			firmware/gv11b/
-l4t-t186	drivers/lib/firmware/gv11b/pmu_sig.bin			firmware/gv11b/
-
 # Bootloader
 l4t-t186	bootloader/adsp-fw.bin				bootloader/
 l4t-t186	bootloader/bpmp_t194.bin			bootloader/
@@ -34,23 +17,6 @@ l4t-t186	bootloader/tos-mon-only_t194.img		bootloader/
 l4t-t186	bootloader/warmboot_t194_prod.bin		bootloader/
 
 # R35
-# Firmware
-l4t-t194	drivers/lib/firmware/gv11b/acr_ucode_dbg.bin		firmware/gv11b/
-l4t-t194	drivers/lib/firmware/gv11b/acr_ucode_prod.bin		firmware/gv11b/
-l4t-t194	drivers/lib/firmware/gv11b/fecs.bin			firmware/gv11b/
-l4t-t194	drivers/lib/firmware/gv11b/fecs_sig.bin			firmware/gv11b/
-l4t-t194	drivers/lib/firmware/gv11b/gpccs.bin			firmware/gv11b/
-l4t-t194	drivers/lib/firmware/gv11b/gpccs_sig.bin		firmware/gv11b/
-l4t-t194	drivers/lib/firmware/gv11b/gpmu_ucode.bin		firmware/gv11b/
-l4t-t194	drivers/lib/firmware/gv11b/gpmu_ucode_desc.bin		firmware/gv11b/
-l4t-t194	drivers/lib/firmware/gv11b/gpmu_ucode_image.bin		firmware/gv11b/
-l4t-t194	drivers/lib/firmware/gv11b/NETA_img.bin			firmware/gv11b/
-l4t-t194	drivers/lib/firmware/gv11b/NETB_img.bin			firmware/gv11b/
-l4t-t194	drivers/lib/firmware/gv11b/NETC_img.bin			firmware/gv11b/
-l4t-t194	drivers/lib/firmware/gv11b/NETD_img.bin			firmware/gv11b/
-l4t-t194	drivers/lib/firmware/gv11b/pmu_bl.bin			firmware/gv11b/
-l4t-t194	drivers/lib/firmware/gv11b/pmu_sig.bin			firmware/gv11b/
-
 # Bootloader
 l4t-t194	bootloader/adsp-fw.bin				bootloader/
 l4t-t194	bootloader/BOOTAA64.efi				bootloader/
